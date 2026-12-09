@@ -1,20 +1,20 @@
 {
-  "name": "lnkparse3",
-  "package": "LnkParse3",
-  "version": "1.0.0",
-  "title": "مكتبة lnkparse3 — مكتبة LnkParse3 للغة APL للغة APL",
-  "description": "مكتبة LnkParse3 للغة APL. كلمات عربية للغة APL تلف حزمة LnkParse3.",
-  "entry": "lnkparse3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "LnkParse3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lnkparse3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lnkparse3"
+ "name": "lnkparse3",
+ "package": "LnkParse3",
+ "version": "1.0.0",
+ "title": "مكتبة lnkparse3 للغة APL",
+ "description": "مكتبة LnkParse3 للغة APL. كلمات عربية للغة APL تلف حزمة LnkParse3.",
+ "entry": "lnkparse3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "LnkParse3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lnkparse3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lnkparse3"
 }
